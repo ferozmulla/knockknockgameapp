@@ -51,7 +51,8 @@ function App() {
     setEmojis('');
 
     try {
-      const url = isRandom ? 'http://localhost:3001/api/jokes/random' : 'http://localhost:3001/api/jokes/generate';
+      const apiBase = import.meta.env.VITE_API_URL || '';
+      const url = isRandom ? `${apiBase}/api/jokes/random` : `${apiBase}/api/jokes/generate`;
       const body = isRandom ? {} : { keyword: keyword.trim() };
 
       const response = await fetch(url, {
