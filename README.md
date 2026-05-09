@@ -4,8 +4,9 @@ A delightful, kid-friendly web application that generates entertaining knock kno
 
 ## 🚀 Live Demo
 
-The application is deployed and live on Google Cloud Run:
-👉 **[Live App URL](https://test-joke-app-439242279983.us-central1.run.app)**
+The application is deployed and live on:
+- **Cloud Run (Full Stack)**: 👉 [Live App URL](https://test-joke-app-439242279983.us-central1.run.app)
+- **GitHub Pages (Static Frontend)**: 👉 [GitHub Pages URL](https://ferozmulla.github.io/knockknockgameapp/)
 
 ## ✨ Features
 
