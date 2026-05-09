@@ -117,20 +117,20 @@ function App() {
                 Surprise Me
               </button>
             </div>
-
-             <div className="joke-display">
-                {joke && (
-                    <>
-                        <p className="body-lg joke-text">{joke}</p>
-                        <p className="emojis">{emojis}</p>
-                    </>
-                )}
-             </div>
-             <div className="progress-indicator body-sm">
-                Jokes generated: {jokeCount} / 3
-             </div>
           </>
         )}
+
+         <div className="joke-display">
+            {joke && (
+                <>
+                    <p className="body-lg joke-text">{joke}</p>
+                    <p className="emojis">{emojis}</p>
+                </>
+            )}
+         </div>
+         <div className="progress-indicator body-sm">
+            Jokes generated: {jokeCount} / 3
+         </div>
       </main>
     </div>
   )
